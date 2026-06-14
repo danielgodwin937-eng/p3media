@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family:'segoe ui','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: black;
+    color: antiquewhite;
+    margin: 0;
+
+}
+.page-shell{
+    width:min(1200px,calc(100%-9rem)) ;
+    margin:0 auto;
+}
+.header{
+    margin-top:5px ;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid rgba(255,255,255,0.4) ;
+}
+.nav{
+    display: flex;
+}
+nav a{
+    margin:0 20px;
+    text-decoration: none;
+    color: antiquewhite;
+}
+#nav-logo{
+    width: 140px;
+    height: 140px;
+}
+    
+.hero-badge{
+    margin-bottom: 0px;
+    background:rgba(27, 13, 13, 0.4);
+    width:220px;
+    color:rgba(255,255,255,);
+    border-radius:12px;
+    font-size:12px;
+    padding:2px 8px;
+}
+
+i{margin: left 7px; 
+}
+
+.hero-title h1{
+    max-width :15ch;
+    font-size:clamp(3rem,7vw,6rem);
+    margin:0;
+
+
+
+}
+div.hero-title img{
+    width:250px;
+    height:150px;
+
+    
+}
+div.hero-title{
+    display: flex;
+    align-self:center ;
+    justify-content: space-between;
+    flex-direction: row;
+    width:100vw;
+    flex-direction: row;
+}
+
+
+.sub-title p{
+    max-width: 50ch; 
+    font-size:16px;
+    color:antiquewhite;
+}
+.hero-btn-container button{
+    font-size: 12px;
+    margin:0 8px;
+    padding:0.7rem 1rem ;
+}
+.demo-filled-btn{
+    color:azure;
+    border-radius :5px;
+    border:none;
+    background:orangered;
+
+}
+.learn-more-btn{
+    border-radius: 5px; 
+    background: transparent;
+    color:beige;
+    border:1px solid rgba(255,255,255,0.4);
+}
